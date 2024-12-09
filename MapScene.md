@@ -1,4 +1,4 @@
-### constructor(map,[options])
+# constructor(map,[options])
 
 - params
   - `{Map} map ` : map instance
