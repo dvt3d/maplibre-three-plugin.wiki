@@ -24,3 +24,4 @@ const map = new maplibregl.Map({
   zoom: 1, // starting zoom
 })
 const mapScene = new MapScene(map)
+```
