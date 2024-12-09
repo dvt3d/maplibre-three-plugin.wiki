@@ -1,8 +1,6 @@
-
-
 `maplibre-three-plugin` is a bridge plugin that cleverly connects [MapLibre GL JS](https://maplibre.org/maplibre-gl-js/docs/) with [Three.js](https://threejs.org/), enabling developers to implement 3D rendering and animation on maps.
 
-## Install
+# Install
 
 ```shell
 npm install @dvgis/maplibre-three-plugin
@@ -10,7 +8,7 @@ npm install @dvgis/maplibre-three-plugin
 yarn add @dvgis/maplibre-three-plugin
 ```
 
-## Start
+# Quickly Start
 
 `maplibre-three-plugin` depends on three, please make sure three is installed before using it.
 
