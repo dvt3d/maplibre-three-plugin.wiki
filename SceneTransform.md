@@ -1,4 +1,4 @@
-### methods
+# methods
 
 - projectedUnitsPerMeter(lat)
 
